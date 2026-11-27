@@ -3,11 +3,16 @@
 | # | 주제 | 출처 | 예약 시각 (KST) | 7일 조회수 | 메모 |
 |---|------|------|----------------|-----------|------|
 | 001 | Biggest countries by area | CIA World Factbook | 2026-11-28 00:05 | | 첫 업로드 |
-| 002 | Most populated countries | UN WPP 2024 (2023) | 2026-11-28 13:00 | | 11월 한도 채우기 |
-| 003 | Biggest economies | IMF (2026 est.) | 2026-11-28 18:00 | | 11월 한도 채우기 |
-| 004 | Longest coastlines | CIA World Factbook | 2026-11-28 22:00 | | 11월 한도 채우기 |
-| 005 | Paris 2024 gold medals | Paris 2024 medal table | 2026-11-29 13:00 | | 11월 한도 채우기 |
-| 006 | Most visited countries | UN Tourism (2024) | 2026-11-29 18:00 | | 11월 한도 채우기 |
-| 007 | Tallest buildings | CTBUH | 2026-11-29 22:00 | | 11월 한도 채우기 |
-| 008 | Most World Cup titles | FIFA (after 2026 WC) | 2026-11-30 13:00 | | 11월 한도 채우기 |
-| 009 | Smallest countries | UN Statistics Division | 2026-11-30 19:00 | | 11월 한도 채우기 |
+| 002 | Most populated countries | UN WPP 2024 (2023) | 2026-11-28 09:30 | | 11월 한도 채우기 |
+| 003 | Biggest economies | IMF (2026 est.) | 2026-11-28 20:00 | | 11월 한도 채우기 |
+| 004 | Longest coastlines | CIA World Factbook | 2026-11-29 03:00 | | 11월 한도 채우기 |
+| 005 | Paris 2024 gold medals | Paris 2024 medal table | 2026-11-29 20:00 | | 11월 한도 채우기 |
+| 006 | Most visited countries | UN Tourism (2024) | 2026-11-30 03:00 | | 11월 한도 채우기 |
+| 007 | Tallest buildings | CTBUH | 2026-11-30 09:30 | | 11월 한도 채우기 |
+| 008 | Most World Cup titles | FIFA (after 2026 WC) | 2026-11-30 20:00 | | 11월 한도 채우기 |
+| 009 | Smallest countries | UN Statistics Division | 2026-11-30 23:00 | | 11월 한도 채우기 |
+
+## Posting rules (알고리즘용)
+- 게시 시간(KST): 09:00~09:30(미국 저녁), 03:00(유럽 저녁·미국 오후), 20:00~23:00(아시아 저녁·유럽 낮)
+- 영상: 틱톡/쇼츠 UI 안전영역(오른쪽 버튼·하단 캡션) 안에 모든 정보, 0.8초 안에 첫 움직임, 1위 전 "Guess #1 in the comments!"
+- 첫 댓글(firstCommentText)로 1위 맞히기 질문 달기
