@@ -1,0 +1,21 @@
+{
+  "title_line1": "BIGGEST COUNTRIES",
+  "title_line2": "BY AREA",
+  "hook": "Wait for #1...",
+  "unit": "km²",
+  "value_format": "millions",
+  "source": "Source: CIA World Factbook (total area)",
+  "outro": "Where does YOUR country rank?",
+  "items": [
+    {"code": "ru", "name": "Russia",     "value": 17098242},
+    {"code": "ca", "name": "Canada",     "value": 9984670},
+    {"code": "us", "name": "USA",        "value": 9833517},
+    {"code": "cn", "name": "China",      "value": 9596960},
+    {"code": "br", "name": "Brazil",     "value": 8515770},
+    {"code": "au", "name": "Australia",  "value": 7741220},
+    {"code": "in", "name": "India",      "value": 3287263},
+    {"code": "ar", "name": "Argentina",  "value": 2780400},
+    {"code": "kz", "name": "Kazakhstan", "value": 2724900},
+    {"code": "dz", "name": "Algeria",    "value": 2381740}
+  ]
+}

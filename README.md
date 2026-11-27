@@ -1,0 +1,26 @@
+# Flag Rank Shorts — 자동 운영 채널
+
+전세계 대상, 얼굴·목소리 없는 국기 순위 카운트다운 쇼츠 (약 23~30초, 영어 텍스트).
+주제(테마)는 `episodes/*.json` 만 바꾸면 되고, 렌더러는 그대로 씁니다.
+
+## 구조
+- `render.py` — 에피소드 JSON → 1080x1920 MP4 (효과음은 코드로 합성, 저작권 음악 없음)
+- `episodes/NNN_slug.json` — 에피소드 데이터 (items는 1위부터)
+- `videos/NNN_slug.mp4` — 렌더 결과 (Metricool이 이 파일의 공개 URL로 업로드)
+- `LOG.md` — 업로드 기록과 성과 메모 (주간 점검 때 갱신)
+- `scripts/setup.sh` — 새 세션 1회 준비 (국기 SVG, 파이썬 패키지)
+
+## 매일 운영 규칙 (예약 작업이 따르는 절차)
+1. `scripts/setup.sh` 실행
+2. vidIQ로 국기/국가 비교 쇼츠 중 최근 잘 되는 주제 확인 (`vidiq_outliers`, `vidiq_trending_videos`)
+3. LOG.md에 없는 새 주제 1개 선정. 조건:
+   - 공신력 있는 출처(CIA World Factbook, World Bank, UN, IMF, 공식 기관)로 **웹에서 수치 확인 후** 작성
+   - 정치·분쟁·종교 등 논란 주제 제외, 국경 분쟁 지역 제외
+   - 10개 항목, 국가 코드는 ISO 3166-1 alpha-2 소문자 (flag-icons 파일명)
+4. `episodes/NNN_slug.json` 작성 → `python3 render.py episodes/X.json videos/X.mp4` → 프레임 확인
+5. git push 후 raw URL로 Metricool 예약 (YouTube short, madeForKids=false, isAiGeneratedContent=false, category=EDUCATION)
+6. LOG.md에 번호·주제·출처·예약 시각 기록
+
+## 주간 점검 (일요일)
+- Metricool/vidIQ로 지난 7일 조회수 확인 → LOG.md에 기록
+- 잘 된 주제 계열은 늘리고, 안 된 계열은 줄임. 3주 연속 부진하면 테마 전환 제안
