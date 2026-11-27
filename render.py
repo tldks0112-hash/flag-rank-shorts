@@ -49,19 +49,25 @@ def gradient():
     img = (top * (1 - a) + bot * a).astype(np.uint8)
     return Image.fromarray(np.repeat(img, W, axis=1), "RGB")
 
+# Safe zone: nothing important under TikTok/Shorts overlays
+# (right-side action buttons, top tabs, bottom caption/username area).
+SAFE_L, SAFE_R, SAFE_T, SAFE_B = 40, 880, 230, 1500
+CX = (SAFE_L + SAFE_R) // 2
+
 def main(ep_path, out_path, flags_dir):
     ep = json.load(open(ep_path))
     items = ep["items"]
     n = len(items)
     vmax = max(i["value"] for i in items)
-    flags = {i["code"]: load_flag(i["code"], flags_dir, 128, 96) for i in items}
-    big_flag = load_flag(items[0]["code"], flags_dir, 640, 480)
+    FW, FH = 88, 66
+    flags = {i["code"]: load_flag(i["code"], flags_dir, FW, FH) for i in items}
+    big_flag = load_flag(items[0]["code"], flags_dir, 560, 420)
     bg = gradient()
 
-    # timeline (seconds)
-    intro = 1.6
-    step = 1.7
-    suspense = 1.4          # extra pause before #1
+    # timeline (seconds) - fast pacing for retention, quick first motion
+    intro = 0.8
+    step = 1.25
+    suspense = 1.6          # "Guess #1" pause before the reveal (comment bait)
     t_reveal = [None] * n   # index 0 = rank 1
     t = intro
     for r in range(n - 1, 0, -1):
@@ -69,10 +75,11 @@ def main(ep_path, out_path, flags_dir):
         t += step
     t += suspense
     t_reveal[0] = t
-    t_end_list = t + 2.6
-    total = t_end_list + 2.4
+    t_end_list = t + 2.2
+    total = t_end_list + 1.9
 
-    top_y, row_h = 470, 128
+    top_y = 500
+    row_h = min(96, (1462 - top_y) // n)
     def row_y(rank_idx):
         return top_y + rank_idx * row_h
 
@@ -85,6 +92,7 @@ def main(ep_path, out_path, flags_dir):
     make_audio(out_path + ".wav", t_reveal, total)
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 
+    nameX, valX = 232, SAFE_R - 12
     nframes = int(total * FPS)
     for fi in range(nframes):
         ts = fi / FPS
@@ -92,86 +100,87 @@ def main(ep_path, out_path, flags_dir):
         d = ImageDraw.Draw(img, "RGBA")
 
         # title
-        d.text((W // 2, 150), ep["title_line1"], font=f(84), fill="white", anchor="mm")
-        d.text((W // 2, 245), ep["title_line2"], font=f(84), fill=ACCENT, anchor="mm")
+        d.text((CX, 290), ep["title_line1"], font=f(72), fill="white", anchor="mm")
+        d.text((CX, 370), ep["title_line2"], font=f(72), fill=ACCENT, anchor="mm")
         pulse = 0.5 + 0.5 * math.sin(ts * 6)
         if ts < t_reveal[0]:
-            d.text((W // 2, 345), ep["hook"], font=f(52, True),
-                   fill=(255, 220, 90, int(150 + 105 * pulse)), anchor="mm")
+            guessing = ts >= t_reveal[0] - suspense
+            txt = "Guess #1 in the comments!" if guessing else ep["hook"]
+            col = (255, 120, 90) if guessing else (255, 220, 90)
+            d.text((CX, 450), txt, font=f(44, True),
+                   fill=col + (int(150 + 105 * pulse),), anchor="mm")
 
         # rows
         for r in range(n):
             y = row_y(r)
+            hgt = row_h - 10
             rank_col = GOLD if r == 0 else SILVER if r == 1 else BRONZE if r == 2 else (150, 160, 190)
-            d.rounded_rectangle((40, y, W - 40, y + row_h - 16), 22, fill=(255, 255, 255, 18))
-            d.text((100, y + (row_h - 16) // 2), f"#{r+1}", font=f(54), fill=rank_col, anchor="mm")
+            d.rounded_rectangle((SAFE_L, y, SAFE_R, y + hgt), 18, fill=(255, 255, 255, 18))
+            d.text((86, y + hgt // 2), f"#{r+1}", font=f(40), fill=rank_col, anchor="mm")
             tr = t_reveal[r]
             if ts < tr:
-                d.text((W // 2 + 60, y + (row_h - 16) // 2), "?", font=f(60),
+                d.text((CX + 40, y + hgt // 2), "?", font=f(48),
                        fill=(255, 255, 255, 70), anchor="mm")
                 continue
-            p = ease((ts - tr) / 0.45)
+            p = ease((ts - tr) / 0.4)
             off = int((1 - p) * 700)
             it = items[r]
             fl = flags[it["code"]]
-            img.paste(fl, (170 + off, y + 8), fl)
+            img.paste(fl, (132 + off, y + (hgt - FH) // 2), fl)
             d = ImageDraw.Draw(img, "RGBA")
-            d.text((325 + off, y + 32), it["name"], font=f(46), fill="white", anchor="lm")
-            # bar
-            pb = ease((ts - tr - 0.15) / 0.8)
-            bar_max = W - 40 - 325 - 30
+            d.text((nameX + off, y + 28), it["name"], font=f(36), fill="white", anchor="lm")
+            pb = ease((ts - tr - 0.1) / 0.7)
+            bar_max = SAFE_R - 20 - nameX
             bw = int(bar_max * it["value"] / vmax * pb)
             if bw > 0:
-                d.rounded_rectangle((325 + off, y + 68, 325 + off + bw, y + 96), 12,
+                d.rounded_rectangle((nameX + off, y + 56, nameX + off + bw, y + 74), 9,
                                     fill=rank_col + (230,))
-            d.text((W - 70 + off, y + 32), fmt(it["value"] * pb, ep["value_format"], ep["unit"]),
-                   font=f(38, True), fill=(220, 230, 255), anchor="rm")
-            # flash on new reveal
+            d.text((valX + off, y + 28), fmt(it["value"] * pb, ep["value_format"], ep["unit"]),
+                   font=f(32, True), fill=(220, 230, 255), anchor="rm")
             fl_a = max(0.0, 1 - (ts - tr) / 0.5)
             if fl_a > 0:
-                d.rounded_rectangle((40, y, W - 40, y + row_h - 16), 22,
-                                    outline=rank_col + (int(255 * fl_a),), width=6)
+                d.rounded_rectangle((SAFE_L, y, SAFE_R, y + hgt), 18,
+                                    outline=rank_col + (int(255 * fl_a),), width=5)
 
         # #1 celebration overlay
-        if t_reveal[0] + 0.9 <= ts < t_end_list:
-            a = ease((ts - t_reveal[0] - 0.9) / 0.4)
-            ov = Image.new("RGBA", (W, H), (0, 0, 0, int(170 * a)))
+        if t_reveal[0] + 0.8 <= ts < t_end_list:
+            a = ease((ts - t_reveal[0] - 0.8) / 0.35)
+            ov = Image.new("RGBA", (W, H), (0, 0, 0, int(175 * a)))
             img.paste(ov, (0, 0), ov)
-            d = ImageDraw.Draw(img, "RGBA")
             s = 0.8 + 0.2 * a
-            bf = big_flag.resize((int(640 * s), int(480 * s)))
-            img.paste(bf, ((W - bf.width) // 2, 640), bf)
+            bf = big_flag.resize((int(560 * s), int(420 * s)))
+            img.paste(bf, (CX - bf.width // 2, 660 + int((420 - bf.height) / 2)), bf)
             d = ImageDraw.Draw(img, "RGBA")
-            d.text((W // 2, 560), "#1", font=f(110), fill=GOLD + (int(255 * a),), anchor="mm")
-            d.text((W // 2, 1230), items[0]["name"].upper(), font=f(96),
+            d.text((CX, 600), "#1", font=f(100), fill=GOLD + (int(255 * a),), anchor="mm")
+            d.text((CX, 1170), items[0]["name"].upper(), font=f(84),
                    fill=(255, 255, 255, int(255 * a)), anchor="mm")
-            d.text((W // 2, 1330), fmt(items[0]["value"], ep["value_format"], ep["unit"]),
-                   font=f(56, True), fill=ACCENT + (int(255 * a),), anchor="mm")
+            d.text((CX, 1265), fmt(items[0]["value"], ep["value_format"], ep["unit"]),
+                   font=f(52, True), fill=ACCENT + (int(255 * a),), anchor="mm")
 
         # outro
         if ts >= t_end_list:
-            a = ease((ts - t_end_list) / 0.4)
+            a = ease((ts - t_end_list) / 0.35)
             ov = Image.new("RGBA", (W, H), (8, 8, 20, int(225 * a)))
             img.paste(ov, (0, 0), ov)
             d = ImageDraw.Draw(img, "RGBA")
-            lines = wrap(ep["outro"], 18)
+            lines = wrap(ep["outro"], 17)
             for k, ln in enumerate(lines):
-                d.text((W // 2, 860 + k * 110), ln, font=f(84),
+                d.text((CX, 680 + k * 100), ln, font=f(74),
                        fill=(255, 255, 255, int(255 * a)), anchor="mm")
-            d.text((W // 2, 860 + len(lines) * 110 + 60), "Comment below!", font=f(56, True),
+            yb = 680 + len(lines) * 100
+            d.text((CX, yb + 30), "Comment below!", font=f(50, True),
                    fill=GOLD + (int(255 * a),), anchor="mm")
-            # subscribe CTA (pulsing red button)
             pul = 1 + 0.04 * math.sin(ts * 8)
-            bw_, bh_ = int(560 * pul), int(120 * pul)
-            by = 860 + len(lines) * 110 + 200
-            d.rounded_rectangle(((W - bw_) // 2, by, (W + bw_) // 2, by + bh_), 60,
+            bw_, bh_ = int(520 * pul), int(110 * pul)
+            by = yb + 130
+            d.rounded_rectangle((CX - bw_ // 2, by, CX + bw_ // 2, by + bh_), 55,
                                 fill=(230, 33, 23, int(255 * a)))
-            d.text((W // 2, by + bh_ // 2), "SUBSCRIBE", font=f(64), fill=(255, 255, 255, int(255 * a)), anchor="mm")
-            d.text((W // 2, by + bh_ + 70), "New world ranking every few days", font=f(40, True),
+            d.text((CX, by + bh_ // 2), "SUBSCRIBE", font=f(58), fill=(255, 255, 255, int(255 * a)), anchor="mm")
+            d.text((CX, by + bh_ + 60), "New world ranking every few days", font=f(36, True),
                    fill=(255, 255, 255, int(200 * a)), anchor="mm")
 
-        d.text((W // 2, H - 60), ep["source"], font=f(30, True),
-               fill=(255, 255, 255, 110), anchor="mm")
+        d.text((CX, 1490), ep["source"], font=f(24, True),
+               fill=(255, 255, 255, 120), anchor="mm")
         proc.stdin.write(img.tobytes())
 
     proc.stdin.close()
