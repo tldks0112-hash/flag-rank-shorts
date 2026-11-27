@@ -1,0 +1,61 @@
+{
+  "title_line1": "SMALLEST",
+  "title_line2": "COUNTRIES",
+  "hook": "#1 is TINY...",
+  "unit": "km²",
+  "value_format": "auto",
+  "source": "Source: UN Statistics Division (total area)",
+  "outro": "Have you been to any?",
+  "items": [
+    {
+      "code": "va",
+      "name": "Vatican City",
+      "value": 0.44
+    },
+    {
+      "code": "mc",
+      "name": "Monaco",
+      "value": 2.0
+    },
+    {
+      "code": "nr",
+      "name": "Nauru",
+      "value": 21
+    },
+    {
+      "code": "tv",
+      "name": "Tuvalu",
+      "value": 26
+    },
+    {
+      "code": "sm",
+      "name": "San Marino",
+      "value": 61
+    },
+    {
+      "code": "li",
+      "name": "Liechtenstein",
+      "value": 160
+    },
+    {
+      "code": "mh",
+      "name": "Marshall Is.",
+      "value": 181
+    },
+    {
+      "code": "kn",
+      "name": "St Kitts & Nevis",
+      "value": 261
+    },
+    {
+      "code": "mv",
+      "name": "Maldives",
+      "value": 300
+    },
+    {
+      "code": "mt",
+      "name": "Malta",
+      "value": 315
+    }
+  ]
+}

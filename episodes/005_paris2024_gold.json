@@ -1,0 +1,61 @@
+{
+  "title_line1": "PARIS 2024",
+  "title_line2": "GOLD MEDALS",
+  "hook": "Wait for #1...",
+  "unit": "golds",
+  "value_format": "plain",
+  "source": "Source: Paris 2024 official medal table",
+  "outro": "Did your country win gold?",
+  "items": [
+    {
+      "code": "us",
+      "name": "USA",
+      "value": 40
+    },
+    {
+      "code": "cn",
+      "name": "China",
+      "value": 40
+    },
+    {
+      "code": "jp",
+      "name": "Japan",
+      "value": 20
+    },
+    {
+      "code": "au",
+      "name": "Australia",
+      "value": 18
+    },
+    {
+      "code": "fr",
+      "name": "France",
+      "value": 16
+    },
+    {
+      "code": "nl",
+      "name": "Netherlands",
+      "value": 15
+    },
+    {
+      "code": "gb",
+      "name": "Great Britain",
+      "value": 14
+    },
+    {
+      "code": "kr",
+      "name": "South Korea",
+      "value": 13
+    },
+    {
+      "code": "it",
+      "name": "Italy",
+      "value": 12
+    },
+    {
+      "code": "de",
+      "name": "Germany",
+      "value": 12
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title_line1": "TALLEST",
+  "title_line2": "BUILDINGS",
+  "hook": "Wait for #1...",
+  "unit": "m",
+  "value_format": "plain",
+  "source": "Source: CTBUH (architectural height)",
+  "outro": "Which would you climb?",
+  "items": [
+    {
+      "code": "ae",
+      "name": "Burj Khalifa",
+      "value": 828
+    },
+    {
+      "code": "my",
+      "name": "Merdeka 118",
+      "value": 679
+    },
+    {
+      "code": "cn",
+      "name": "Shanghai Tower",
+      "value": 632
+    },
+    {
+      "code": "sa",
+      "name": "Makkah Clock",
+      "value": 601
+    },
+    {
+      "code": "cn",
+      "name": "Ping An Centre",
+      "value": 599
+    },
+    {
+      "code": "kr",
+      "name": "Lotte World",
+      "value": 555
+    },
+    {
+      "code": "us",
+      "name": "One WTC",
+      "value": 541
+    },
+    {
+      "code": "cn",
+      "name": "Guangzhou CTF",
+      "value": 530
+    },
+    {
+      "code": "cn",
+      "name": "Tianjin CTF",
+      "value": 530
+    },
+    {
+      "code": "cn",
+      "name": "CITIC Tower",
+      "value": 528
+    }
+  ]
+}

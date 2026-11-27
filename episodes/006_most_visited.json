@@ -1,0 +1,61 @@
+{
+  "title_line1": "MOST VISITED",
+  "title_line2": "COUNTRIES",
+  "hook": "Wait for #1...",
+  "unit": "M visitors",
+  "value_format": "decimal1",
+  "source": "Source: UN Tourism (2024 arrivals)",
+  "outro": "Which one have YOU visited?",
+  "items": [
+    {
+      "code": "fr",
+      "name": "France",
+      "value": 102.0
+    },
+    {
+      "code": "es",
+      "name": "Spain",
+      "value": 93.8
+    },
+    {
+      "code": "us",
+      "name": "USA",
+      "value": 72.4
+    },
+    {
+      "code": "it",
+      "name": "Italy",
+      "value": 60.6
+    },
+    {
+      "code": "tr",
+      "name": "Turkey",
+      "value": 57.8
+    },
+    {
+      "code": "mx",
+      "name": "Mexico",
+      "value": 45.0
+    },
+    {
+      "code": "gb",
+      "name": "UK",
+      "value": 41.8
+    },
+    {
+      "code": "de",
+      "name": "Germany",
+      "value": 37.5
+    },
+    {
+      "code": "jp",
+      "name": "Japan",
+      "value": 36.9
+    },
+    {
+      "code": "gr",
+      "name": "Greece",
+      "value": 36.0
+    }
+  ]
+}

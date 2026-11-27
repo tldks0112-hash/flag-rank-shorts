@@ -25,7 +25,19 @@ def ease(t):
 def fmt(v, mode, unit):
     if mode == "millions":
         return f"{v/1e6:.2f}M {unit}"
-    return f"{v:,.0f} {unit}"
+    if mode == "millions0":
+        return f"{v/1e6:,.0f}M {unit}".strip()
+    if mode == "usd_trillions":
+        return f"${v/1e12:.2f}T"
+    if mode == "decimal1":
+        return f"{v:,.1f}{unit}"
+    if mode == "auto":
+        if v < 10:
+            return f"{v:.2f} {unit}"
+        return f"{v:,.0f} {unit}"
+    if unit.endswith("s") and round(v) == 1:
+        unit = unit[:-1]
+    return f"{v:,.0f} {unit}".strip()
 
 def load_flag(code, flags_dir, w, h):
     png = cairosvg.svg2png(url=f"{flags_dir}/{code}.svg", output_width=w, output_height=h)

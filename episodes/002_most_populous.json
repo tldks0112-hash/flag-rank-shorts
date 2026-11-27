@@ -1,0 +1,61 @@
+{
+  "title_line1": "MOST POPULATED",
+  "title_line2": "COUNTRIES",
+  "hook": "Wait for #1...",
+  "unit": "people",
+  "value_format": "millions0",
+  "source": "Source: UN World Population Prospects 2024 (2023)",
+  "outro": "Is YOUR country on the list?",
+  "items": [
+    {
+      "code": "in",
+      "name": "India",
+      "value": 1438069596
+    },
+    {
+      "code": "cn",
+      "name": "China",
+      "value": 1422584933
+    },
+    {
+      "code": "us",
+      "name": "USA",
+      "value": 343477335
+    },
+    {
+      "code": "id",
+      "name": "Indonesia",
+      "value": 281190067
+    },
+    {
+      "code": "pk",
+      "name": "Pakistan",
+      "value": 247504495
+    },
+    {
+      "code": "ng",
+      "name": "Nigeria",
+      "value": 227882945
+    },
+    {
+      "code": "br",
+      "name": "Brazil",
+      "value": 211140729
+    },
+    {
+      "code": "bd",
+      "name": "Bangladesh",
+      "value": 171466990
+    },
+    {
+      "code": "ru",
+      "name": "Russia",
+      "value": 145440500
+    },
+    {
+      "code": "mx",
+      "name": "Mexico",
+      "value": 129739759
+    }
+  ]
+}

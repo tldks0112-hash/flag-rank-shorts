@@ -1,0 +1,61 @@
+{
+  "title_line1": "LONGEST",
+  "title_line2": "COASTLINES",
+  "hook": "#1 will shock you...",
+  "unit": "km",
+  "value_format": "plain",
+  "source": "Source: CIA World Factbook",
+  "outro": "Did you guess #1?",
+  "items": [
+    {
+      "code": "ca",
+      "name": "Canada",
+      "value": 202080
+    },
+    {
+      "code": "no",
+      "name": "Norway",
+      "value": 83281
+    },
+    {
+      "code": "id",
+      "name": "Indonesia",
+      "value": 54716
+    },
+    {
+      "code": "ru",
+      "name": "Russia",
+      "value": 37653
+    },
+    {
+      "code": "ph",
+      "name": "Philippines",
+      "value": 36289
+    },
+    {
+      "code": "jp",
+      "name": "Japan",
+      "value": 29751
+    },
+    {
+      "code": "au",
+      "name": "Australia",
+      "value": 25760
+    },
+    {
+      "code": "us",
+      "name": "USA",
+      "value": 19924
+    },
+    {
+      "code": "nz",
+      "name": "New Zealand",
+      "value": 15134
+    },
+    {
+      "code": "cn",
+      "name": "China",
+      "value": 14500
+    }
+  ]
+}

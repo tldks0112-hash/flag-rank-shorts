@@ -1,0 +1,61 @@
+{
+  "title_line1": "BIGGEST",
+  "title_line2": "ECONOMIES",
+  "hook": "#1 is no surprise...",
+  "unit": "",
+  "value_format": "usd_trillions",
+  "source": "Source: IMF (2026 GDP estimates)",
+  "outro": "Where does YOUR country rank?",
+  "items": [
+    {
+      "code": "us",
+      "name": "USA",
+      "value": 32642373000000.0
+    },
+    {
+      "code": "cn",
+      "name": "China",
+      "value": 21546403000000.0
+    },
+    {
+      "code": "de",
+      "name": "Germany",
+      "value": 5471299000000.0
+    },
+    {
+      "code": "jp",
+      "name": "Japan",
+      "value": 4341986000000.0
+    },
+    {
+      "code": "gb",
+      "name": "UK",
+      "value": 4268446000000.0
+    },
+    {
+      "code": "in",
+      "name": "India",
+      "value": 4060207000000.0
+    },
+    {
+      "code": "fr",
+      "name": "France",
+      "value": 3554155000000.0
+    },
+    {
+      "code": "ru",
+      "name": "Russia",
+      "value": 2861156000000.0
+    },
+    {
+      "code": "it",
+      "name": "Italy",
+      "value": 2701737000000.0
+    },
+    {
+      "code": "br",
+      "name": "Brazil",
+      "value": 2654761000000.0
+    }
+  ]
+}

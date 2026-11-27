@@ -1,0 +1,51 @@
+{
+  "title_line1": "MOST WORLD CUP",
+  "title_line2": "TITLES",
+  "hook": "After 2026...",
+  "unit": "titles",
+  "value_format": "plain",
+  "source": "Source: FIFA (as of 2026 World Cup)",
+  "outro": "Who wins in 2030?",
+  "items": [
+    {
+      "code": "br",
+      "name": "Brazil",
+      "value": 5
+    },
+    {
+      "code": "de",
+      "name": "Germany",
+      "value": 4
+    },
+    {
+      "code": "it",
+      "name": "Italy",
+      "value": 4
+    },
+    {
+      "code": "ar",
+      "name": "Argentina",
+      "value": 3
+    },
+    {
+      "code": "fr",
+      "name": "France",
+      "value": 2
+    },
+    {
+      "code": "uy",
+      "name": "Uruguay",
+      "value": 2
+    },
+    {
+      "code": "es",
+      "name": "Spain",
+      "value": 2
+    },
+    {
+      "code": "gb-eng",
+      "name": "England",
+      "value": 1
+    }
+  ]
+}
