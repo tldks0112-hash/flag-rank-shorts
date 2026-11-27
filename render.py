@@ -148,6 +148,15 @@ def main(ep_path, out_path, flags_dir):
                        fill=(255, 255, 255, int(255 * a)), anchor="mm")
             d.text((W // 2, 860 + len(lines) * 110 + 60), "Comment below!", font=f(56, True),
                    fill=GOLD + (int(255 * a),), anchor="mm")
+            # subscribe CTA (pulsing red button)
+            pul = 1 + 0.04 * math.sin(ts * 8)
+            bw_, bh_ = int(560 * pul), int(120 * pul)
+            by = 860 + len(lines) * 110 + 200
+            d.rounded_rectangle(((W - bw_) // 2, by, (W + bw_) // 2, by + bh_), 60,
+                                fill=(230, 33, 23, int(255 * a)))
+            d.text((W // 2, by + bh_ // 2), "SUBSCRIBE", font=f(64), fill=(255, 255, 255, int(255 * a)), anchor="mm")
+            d.text((W // 2, by + bh_ + 70), "New world ranking every few days", font=f(40, True),
+                   fill=(255, 255, 255, int(200 * a)), anchor="mm")
 
         d.text((W // 2, H - 60), ep["source"], font=f(30, True),
                fill=(255, 255, 255, 110), anchor="mm")
