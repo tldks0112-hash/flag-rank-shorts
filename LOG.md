@@ -11,6 +11,7 @@
 | 007 | Tallest buildings | CTBUH | 2026-11-30 09:30 | | 11월 한도 채우기 |
 | 008 | Most World Cup titles | FIFA (after 2026 WC) | 2026-11-30 20:00 | | 11월 한도 채우기 |
 | 009 | Smallest countries | UN Statistics Division | 2026-11-30 23:00 | | 11월 한도 채우기 |
+| 010 | Most millionaires by country | UBS Global Wealth Report 2025 (end-2024) | 2026-11-29 09:00 | | why: vidIQ 숏츠 아웃라이어 'Which country has the MOST millionaires?' 159x(216구독), 'Who has the most billionaires?' 99x/1.3M, 'Richest countries GDP per capita' 36x → 부(富) 계열 수요 확인. 미국·중국·영국·한국 등 대형 국가 포함 |
 
 ## Posting rules (알고리즘용)
 - 게시 시간(KST): 09:00~09:30(미국 저녁), 03:00(유럽 저녁·미국 오후), 20:00~23:00(아시아 저녁·유럽 낮)
