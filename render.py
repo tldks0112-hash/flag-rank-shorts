@@ -62,6 +62,38 @@ def gradient():
 SAFE_L, SAFE_R, SAFE_T, SAFE_B = 40, 880, 230, 1500
 CX = (SAFE_L + SAFE_R) // 2
 
+import random as _rnd
+_SCR = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+
+def aurora_layer(ts, lw=108, lh=192):
+    """Slow-moving aurora blobs (cheap: computed at low res, upscaled)."""
+    yy, xx = np.mgrid[0:lh, 0:lw].astype(np.float32)
+    out = np.zeros((lh, lw, 3), np.float32)
+    blobs = [((40, 110, 220), 0.18, 0.30, 0.7), ((150, 60, 220), 0.23, 0.55, 1.1),
+             ((40, 180, 200), 0.15, 0.80, 1.6)]
+    for col, spd, by, ph in blobs:
+        cx = lw * (0.5 + 0.38 * math.sin(ts * spd * 2 + ph))
+        cy = lh * (by + 0.06 * math.sin(ts * spd * 3 + ph * 2))
+        r2 = ((xx - cx) ** 2) / (lw * 0.45) ** 2 + ((yy - cy) ** 2) / (lh * 0.16) ** 2
+        out += np.exp(-r2)[..., None] * np.array(col, np.float32)
+    out = np.clip(out * 0.38, 0, 255).astype(np.uint8)
+    return Image.fromarray(out, "RGB").resize((W, H), Image.BILINEAR)
+
+def scramble(name, prog, seed):
+    """Scramble-decode text: letters lock in left to right as prog goes 0->1."""
+    if prog >= 1:
+        return name
+    r = _rnd.Random(seed + int(prog * 30))
+    n_lock = int(len(name) * prog)
+    return "".join(c if (i < n_lock or not c.isalpha()) else r.choice(_SCR)
+                   for i, c in enumerate(name))
+
+def confetti(seed, n=90):
+    r = _rnd.Random(seed)
+    cols = [(255, 200, 40), (80, 200, 255), (255, 90, 120), (140, 255, 160), (255, 255, 255)]
+    return [(r.uniform(SAFE_L, SAFE_R), r.uniform(-500, 0), r.uniform(-60, 60), r.uniform(500, 900),
+             r.choice(cols), r.uniform(8, 16), r.uniform(0, 6.28)) for _ in range(n)]
+
 def main(ep_path, out_path, flags_dir):
     ep = json.load(open(ep_path))
     items = ep["items"]
@@ -101,10 +133,12 @@ def main(ep_path, out_path, flags_dir):
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 
     nameX, valX = 232, SAFE_R - 12
+    CONF = confetti(len(items[0]["name"]) * 31 + n)
     nframes = int(total * FPS)
     for fi in range(nframes):
         ts = fi / FPS
-        img = bg.copy()
+        img = Image.fromarray(np.minimum(255, np.asarray(bg, np.uint16) +
+                                         np.asarray(aurora_layer(ts), np.uint16)).astype(np.uint8), "RGB")
         d = ImageDraw.Draw(img, "RGBA")
 
         # title
@@ -136,7 +170,8 @@ def main(ep_path, out_path, flags_dir):
             fl = flags[it["code"]]
             img.paste(fl, (132 + off, y + (hgt - FH) // 2), fl)
             d = ImageDraw.Draw(img, "RGBA")
-            d.text((nameX + off, y + 28), it["name"], font=f(36), fill="white", anchor="lm")
+            sp = min(1.0, (ts - tr) / 0.45)
+            d.text((nameX + off, y + 28), scramble(it["name"], sp, r * 97), font=f(36), fill="white", anchor="lm")
             pb = ease((ts - tr - 0.1) / 0.7)
             bar_max = SAFE_R - 20 - nameX
             bw = int(bar_max * it["value"] / vmax * pb)
@@ -158,7 +193,24 @@ def main(ep_path, out_path, flags_dir):
             s = 0.8 + 0.2 * a
             bf = big_flag.resize((int(560 * s), int(420 * s)))
             img.paste(bf, (CX - bf.width // 2, 660 + int((420 - bf.height) / 2)), bf)
+            # light sweep across the flag
+            sw = (ts - t_reveal[0] - 0.9) / 0.6
+            if 0 <= sw <= 1:
+                band = Image.new("L", bf.size, 0)
+                bd = ImageDraw.Draw(band)
+                x0 = int(-bf.width * 0.4 + sw * bf.width * 1.6)
+                bd.polygon([(x0, 0), (x0 + 90, 0), (x0 + 90 - 160, bf.height), (x0 - 160, bf.height)], fill=120)
+                white = Image.new("RGBA", bf.size, (255, 255, 255, 255))
+                white.putalpha(band)
+                img.paste(white, (CX - bf.width // 2, 660 + int((420 - bf.height) / 2)), white)
             d = ImageDraw.Draw(img, "RGBA")
+            # confetti burst
+            tc = ts - t_reveal[0] - 0.8
+            for (x, y0, vx, vy, col, sz, rot) in CONF:
+                yy_ = y0 + vy * tc
+                if 0 < yy_ < 1480:
+                    xx_ = x + vx * tc + 18 * math.sin(tc * 5 + rot)
+                    d.rectangle((xx_, yy_, xx_ + sz, yy_ + sz * 0.5), fill=col + (int(230 * a),))
             d.text((CX, 600), "#1", font=f(100), fill=GOLD + (int(255 * a),), anchor="mm")
             d.text((CX, 1170), items[0]["name"].upper(), font=f(84),
                    fill=(255, 255, 255, int(255 * a)), anchor="mm")
