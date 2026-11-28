@@ -1,0 +1,21 @@
+{
+  "title_line1": "MOST",
+  "title_line2": "MILLIONAIRES",
+  "hook": "Wait for #1...",
+  "unit": "M",
+  "value_format": "decimal1",
+  "source": "Source: UBS Global Wealth Report 2025 (USD millionaires, 2024)",
+  "outro": "Is your country on the list?",
+  "items": [
+    {"code": "us", "name": "USA", "value": 23.831},
+    {"code": "cn", "name": "China", "value": 6.327},
+    {"code": "fr", "name": "France", "value": 2.897},
+    {"code": "jp", "name": "Japan", "value": 2.732},
+    {"code": "de", "name": "Germany", "value": 2.675},
+    {"code": "gb", "name": "UK", "value": 2.624},
+    {"code": "ca", "name": "Canada", "value": 2.098},
+    {"code": "au", "name": "Australia", "value": 1.904},
+    {"code": "it", "name": "Italy", "value": 1.344},
+    {"code": "kr", "name": "South Korea", "value": 1.301}
+  ]
+}
