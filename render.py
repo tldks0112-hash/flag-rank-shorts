@@ -9,8 +9,16 @@ from PIL import Image, ImageDraw, ImageFont
 import cairosvg
 
 W, H, FPS = 1080, 1920, 30
-FONT = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
-FONT_B = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
+import os as _os
+def _pick(*paths):
+    for p_ in paths:
+        if _os.path.exists(p_):
+            return p_
+    raise SystemExit("No usable font found: " + ", ".join(paths))
+FONT = _pick("/usr/share/fonts/opentype/inter/Inter-Black.otf",
+             "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
+FONT_B = _pick("/usr/share/fonts/opentype/inter/Inter-Bold.otf",
+               "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 BG_TOP, BG_BOT = (12, 16, 38), (30, 12, 48)
 GOLD, SILVER, BRONZE = (255, 200, 40), (210, 215, 225), (215, 140, 70)
 ACCENT = (80, 200, 255)
