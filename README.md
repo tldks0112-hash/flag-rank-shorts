@@ -17,9 +17,23 @@
    - 공신력 있는 출처(CIA World Factbook, World Bank, UN, IMF, 공식 기관)로 **웹에서 수치 확인 후** 작성
    - 정치·분쟁·종교 등 논란 주제 제외, 국경 분쟁 지역 제외
    - 10개 항목, 국가 코드는 ISO 3166-1 alpha-2 소문자 (flag-icons 파일명)
-4. `episodes/NNN_slug.json` 작성 → `python3 render.py episodes/X.json videos/X.mp4` → 프레임 확인
+4. `episodes/NNN_slug.json` 작성 — **v2 필드 필수**: `question`(상단 고정 훅 질문, 예: "Which country has the most millionaires?"), 반전 포인트가 있는 1~2개 항목에 `note`(짧은 반전 문구, 예: "Beats China!", 25자 이내) → `python3 render.py episodes/X.json videos/X.mp4` → 프레임 확인
 5. git push 후 raw URL로 Metricool 예약 (YouTube short, madeForKids=false, isAiGeneratedContent=false, category=EDUCATION)
 6. LOG.md에 번호·주제·출처·예약 시각 기록
+
+## 영상 포맷 v2 (2026-11-29, 경쟁 채널 분석 반영)
+경쟁/아웃라이어 쇼츠(vidIQ: 국기·지도 랭킹, TikTok 지도 카운트다운) 공통 강점을 렌더러에 적용:
+- 0초부터 큰 질문 훅을 상단 고정 (소리 없이도 주제 파악)
+- 스포트라이트 패널: 공개되는 나라마다 큰 국기 + 세계지도 하이라이트 + 위치 링 (지도형 쇼츠가 니치 아웃라이어 다수)
+- 코드로 합성한 배경 비트(100BPM, 저작권 없음), 공개는 비트에 맞춤, #3·#2는 느리게, "Guess #1" 동안 비트 빠지고 3-2-1
+- `note` 반전 콜아웃 + 효과음 (중반 이탈 방지용 패턴 인터럽트)
+- 아웃트로 = 완성된 순위표 위 댓글 유도("Comment your flag below"), 마지막 0.4초는 첫 프레임으로 블렌딩 → 끊김 없는 루프
+- 지도 데이터: `assets/world.json` (Natural Earth 50m, `scripts/build_map.py`로 생성)
+
+## 제목·캡션 규칙 (v2)
+- 제목은 질문형 + 호기심: "Which Country Has the MOST ___? 🌍" / "Top 10 ___ — #1 will surprise you"
+- 주제 선택 시 라이벌·의외성 있는 지표 우선 (미국 vs 중국, 작은 나라가 큰 나라를 이김 등) → 댓글 논쟁 유도
+- 캡션/첫 댓글: "Like if your flag is here 🌍 Comment your country 👇" (국기 쇼츠 아웃라이어 상위 공통 문구)
 
 ## 주간 점검 (일요일)
 - Metricool/vidIQ로 지난 7일 조회수 확인 → LOG.md에 기록
