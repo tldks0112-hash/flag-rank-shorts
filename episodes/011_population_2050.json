@@ -1,0 +1,22 @@
+{
+  "title_line1": "BIGGEST COUNTRIES",
+  "title_line2": "IN 2050",
+  "question": "Which country will have the most people in 2050?",
+  "hook": "Wait for #1...",
+  "unit": "people",
+  "value_format": "millions0",
+  "source": "Source: UN World Population Prospects 2024 (2050 projection)",
+  "outro": "Will YOUR country grow or shrink?",
+  "items": [
+    {"code": "in", "name": "India", "value": 1680000000},
+    {"code": "cn", "name": "China", "value": 1260000000, "note": "Shrinks by 156M!"},
+    {"code": "us", "name": "USA", "value": 381000000},
+    {"code": "pk", "name": "Pakistan", "value": 372000000},
+    {"code": "ng", "name": "Nigeria", "value": 359000000, "note": "+121M people!"},
+    {"code": "id", "name": "Indonesia", "value": 321000000},
+    {"code": "et", "name": "Ethiopia", "value": 225000000},
+    {"code": "cd", "name": "DR Congo", "value": 218000000},
+    {"code": "br", "name": "Brazil", "value": 217000000},
+    {"code": "bd", "name": "Bangladesh", "value": 215000000}
+  ]
+}

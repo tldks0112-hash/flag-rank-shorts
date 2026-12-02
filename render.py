@@ -413,7 +413,7 @@ def main(ep_path, out_path, flags_dir):
             pul = 1 + 0.05 * math.sin(ts * 9)
             d.text((CX, 745), "Comment your flag below", font=f(int(46 * pul), True),
                    fill=GOLD + (int(255 * a),), anchor="mm")
-            d.text((CX, 835), "Follow for a new world ranking every day", font=f(30, True),
+            d.text((CX, 835), "Follow for a new world ranking every few days", font=f(30, True),
                    fill=(255, 255, 255, int(190 * a)), anchor="mm")
 
         d.text((CX, 1492), ep["source"], font=f(22, True), fill=(255, 255, 255, 120), anchor="mm")

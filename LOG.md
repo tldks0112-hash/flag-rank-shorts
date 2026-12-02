@@ -13,6 +13,7 @@
 | 009 | Smallest countries | UN Statistics Division | 2026-11-30 23:00 | 미게시 | 11월 한도 채우기 |
 | 010 | Most millionaires by country | UBS Global Wealth Report 2025 (end-2024) | 2026-11-29 09:00 | YT 4 / TT 129 | why: vidIQ 숏츠 아웃라이어 'Which country has the MOST millionaires?' 159x(216구독), 'Who has the most billionaires?' 99x/1.3M, 'Richest countries GDP per capita' 36x → 부(富) 계열 수요 확인. 미국·중국·영국·한국 등 대형 국가 포함 |
 
+| 011 | Population in 2050 (projection) | UN WPP 2024 | 2026-12-02 10:00 | | 12/1 자동 제작 실패(사용량 한도) 대체분. 근거: 인구 계열이 TikTok 9K로 최고 성과, Next week focus 1순위 |
 ## Posting rules (알고리즘용)
 - 게시 시간(KST): 09:00~09:30(미국 저녁), 03:00(유럽 저녁·미국 오후), 20:00~23:00(아시아 저녁·유럽 낮)
 - 영상: 틱톡/쇼츠 UI 안전영역(오른쪽 버튼·하단 캡션) 안에 모든 정보, 0.8초 안에 첫 움직임, 1위 전 "Guess #1 in the comments!"
