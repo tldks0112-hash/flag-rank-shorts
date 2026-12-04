@@ -1,0 +1,21 @@
+{
+  "title_line1": "MOST",
+  "title_line2": "BILLIONAIRES",
+  "question": "Which country has the most billionaires?",
+  "hook": "Wait for #1...",
+  "unit": "billionaires",
+  "value_format": "plain",
+  "source": "Source: Forbes World's Billionaires List 2026",
+  "outro": "Will YOUR country make the list?",
+  "items": [
+    {"code": "us", "name": "USA", "value": 989},
+    {"code": "cn", "name": "China", "value": 539, "note": "+89 in one year!"},
+    {"code": "in", "name": "India", "value": 229},
+    {"code": "de", "name": "Germany", "value": 212, "note": "+41 in one year!"},
+    {"code": "ru", "name": "Russia", "value": 147},
+    {"code": "it", "name": "Italy", "value": 89},
+    {"code": "ca", "name": "Canada", "value": 82},
+    {"code": "hk", "name": "Hong Kong", "value": 71},
+    {"code": "br", "name": "Brazil", "value": 70}
+  ]
+}
