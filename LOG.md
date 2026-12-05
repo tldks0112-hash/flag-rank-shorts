@@ -15,6 +15,7 @@
 
 | 011 | Population in 2050 (projection) | UN WPP 2024 | 2026-12-02 10:00 | | 12/1 자동 제작 실패(사용량 한도) 대체분. 근거: 인구 계열이 TikTok 9K로 최고 성과, Next week focus 1순위 |
 | 012 | Most billionaires by country (top 9) | Forbes World's Billionaires List 2026 | 2026-12-05 09:00 | | why: vidIQ 크레딧 소진(이번 회차 신규 조회 불가) → 기존 근거 사용: 'Who has the most billionaires?' 99x/1.3M 숏츠 아웃라이어(010 기록), Next week focus 2순위, 미·중·인도 라이벌. 후보 점수: 억만장자 23 > GDP per capita 21 > 올림픽 메달 16. 10위 대만은 분쟁 지역 규칙으로 제외해 Top 9 |
+| 013 | Richest countries per person (GDP per capita) | IMF WEO Apr 2026 (2025) | 2026-12-08 09:00 | | 12/5 시안님 요청으로 미리 제작. why: Next week focus 3순위 · 012 후보 점수 2위(21) · 1위 리히텐슈타인 반전. vidIQ 크레딧 0(12/27 리셋) → 기존 근거 사용. 마카오(비주권) 제외 |
 ## Posting rules (알고리즘용)
 - 게시 시간(KST): 09:00~09:30(미국 저녁), 03:00(유럽 저녁·미국 오후), 20:00~23:00(아시아 저녁·유럽 낮)
 - 영상: 틱톡/쇼츠 UI 안전영역(오른쪽 버튼·하단 캡션) 안에 모든 정보, 0.8초 안에 첫 움직임, 1위 전 "Guess #1 in the comments!"

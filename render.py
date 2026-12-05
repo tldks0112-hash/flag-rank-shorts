@@ -64,6 +64,8 @@ def fmt(v, mode, unit):
         return f"{v/1e6:,.0f}M {unit}".strip()
     if mode == "usd_trillions":
         return f"${v/1e12:.2f}T"
+    if mode == "usd":
+        return f"${v:,.0f}"
     if mode == "decimal1":
         return f"{v:,.1f}{unit}"
     if mode == "auto":

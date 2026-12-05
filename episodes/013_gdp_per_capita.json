@@ -1,0 +1,22 @@
+{
+  "title_line1": "RICHEST COUNTRIES",
+  "title_line2": "PER PERSON",
+  "question": "Which country is the richest per person?",
+  "hook": "#1 isn't who you think...",
+  "unit": "",
+  "value_format": "usd",
+  "source": "Source: IMF World Economic Outlook, Apr 2026 (GDP per capita, 2025)",
+  "outro": "Where does YOUR country rank?",
+  "items": [
+    {"code": "li", "name": "Liechtenstein", "value": 217928, "note": "Only ~40,000 people!"},
+    {"code": "lu", "name": "Luxembourg", "value": 148247},
+    {"code": "ie", "name": "Ireland", "value": 130652},
+    {"code": "ch", "name": "Switzerland", "value": 115620},
+    {"code": "sg", "name": "Singapore", "value": 99365},
+    {"code": "is", "name": "Iceland", "value": 99071},
+    {"code": "no", "name": "Norway", "value": 94468},
+    {"code": "us", "name": "USA", "value": 89991, "note": "Only big country here!"},
+    {"code": "dk", "name": "Denmark", "value": 77046},
+    {"code": "nl", "name": "Netherlands", "value": 73833}
+  ]
+}
