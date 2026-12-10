@@ -15,6 +15,7 @@
 | 011 | Population in 2050 (projection) | UN WPP 2024 | 2026-12-02 10:00 | YT – / TT 288 | 12/1 자동 제작 실패(사용량 한도) 대체분. 근거: 인구 계열이 TikTok 9K로 최고 성과, Next week focus 1순위 |
 | 012 | Most billionaires by country (top 9) | Forbes World's Billionaires List 2026 | 2026-12-05 09:00 | YT – / TT 283 (1일) | why: vidIQ 크레딧 소진(이번 회차 신규 조회 불가) → 기존 근거 사용: 'Who has the most billionaires?' 99x/1.3M 숏츠 아웃라이어(010 기록), Next week focus 2순위, 미·중·인도 라이벌. 후보 점수: 억만장자 23 > GDP per capita 21 > 올림픽 메달 16. 10위 대만은 분쟁 지역 규칙으로 제외해 Top 9 |
 | 013 | Richest countries per person (GDP per capita) | IMF WEO Apr 2026 (2025) | 2026-12-08 09:00 | | 12/5 시안님 요청으로 미리 제작. why: Next week focus 3순위 · 012 후보 점수 2위(21) · 1위 리히텐슈타인 반전. vidIQ 크레딧 0(12/27 리셋) → 기존 근거 사용. 마카오(비주권) 제외 |
+| 014 | Most UNESCO World Heritage Sites | UNESCO WH List (48th session, Jul 2026; Viszlyn·AtlasWise·StatRanker·Streamline 교차확인) | 2026-12-11 09:00 | | why: vidIQ 크레딧 0(12/27 리셋) → LOG 근거 사용. Next week focus 2순위(여행 006 245 후속). 후보 점수: UNESCO 22 > 빅맥지수 17 > 올림픽 통산메달 15(소련 등 소멸국 문제). 1위 이탈리아 62 vs 중국 61 단 1개 차 라이벌 + 인도·멕시코·영국 포함 |
 ¹ YT 숫자는 11/29 부분값. 12/6 YT 영상별 조회수는 vidIQ 크레딧 0(12/27 리셋)·Metricool 영상별 값 null로 집계 불가(–). TT는 Metricool 12/6 누적.
 
 ## Posting rules (알고리즘용)
@@ -46,7 +47,7 @@
 | 2026-11-29 | 5 (0.5%) | 3,611 (0.04%) | 1 (0.01%) | ~9.6K (9.6%) |
 | 2026-12-06 | 13 (1.3%) | 15,016 (0.15%) | 1 (0.01%) | ~12.7K (12.7%) |
 - YT 1,000 근접 시 → 롱폼 "Top 50" 컴필레이션(8~10분) 제안 예정. TT 8,000 근접 시 → 65초+ Top 20 버전 제안 예정. 현재 둘 다 해당 없음.
-- Metricool 무료 한도: 12월 6/20 사용(게시 4 + 12/8 예약 2). 남은 14.
+- Metricool 무료 한도: 12월 8/20 사용(게시 6 + 12/11 예약 2). 남은 12.
 
 ## Next week focus
 구독 기여는 영상별로 못 봤으므로 조회·YT 급등 주(인구·부·스포츠 업로드 주) 기준. 큰 나라 + 미국·유럽 시청자 관심(경제/스포츠/여행) 위주, 1위가 덜 알려진 지표는 피하기.
