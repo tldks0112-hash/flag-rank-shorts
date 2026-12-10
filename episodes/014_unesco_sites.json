@@ -1,0 +1,22 @@
+{
+  "title_line1": "MOST UNESCO",
+  "title_line2": "HERITAGE SITES",
+  "question": "Which country has the most UNESCO sites?",
+  "hook": "#1 wins by just ONE site...",
+  "unit": "sites",
+  "value_format": "plain",
+  "source": "Source: UNESCO World Heritage List (after July 2026 session)",
+  "outro": "Which site would YOU visit first?",
+  "items": [
+    {"code": "it", "name": "Italy", "value": 62, "note": "Beats China by ONE!"},
+    {"code": "cn", "name": "China", "value": 61},
+    {"code": "fr", "name": "France", "value": 56},
+    {"code": "de", "name": "Germany", "value": 55},
+    {"code": "es", "name": "Spain", "value": 50},
+    {"code": "in", "name": "India", "value": 45},
+    {"code": "mx", "name": "Mexico", "value": 36},
+    {"code": "gb", "name": "UK", "value": 35},
+    {"code": "ru", "name": "Russia", "value": 33},
+    {"code": "ir", "name": "Iran", "value": 30}
+  ]
+}
