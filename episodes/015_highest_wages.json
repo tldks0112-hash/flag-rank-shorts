@@ -1,0 +1,22 @@
+{
+  "title_line1": "HIGHEST PAYING",
+  "title_line2": "COUNTRIES",
+  "question": "Which country has the highest average salary?",
+  "hook": "#1 isn't the USA...",
+  "unit": "",
+  "value_format": "usd",
+  "source": "Source: OECD Average annual wages, 2025 (USD PPP, 2025 prices)",
+  "outro": "What's the average salary in YOUR country?",
+  "items": [
+    {"code": "is", "name": "Iceland", "value": 100605, "note": "Only ~400,000 people!"},
+    {"code": "lu", "name": "Luxembourg", "value": 98530},
+    {"code": "ch", "name": "Switzerland", "value": 92285},
+    {"code": "us", "name": "USA", "value": 86977, "note": "Only big country here!"},
+    {"code": "nl", "name": "Netherlands", "value": 80136},
+    {"code": "be", "name": "Belgium", "value": 80009},
+    {"code": "at", "name": "Austria", "value": 78301},
+    {"code": "dk", "name": "Denmark", "value": 78090},
+    {"code": "de", "name": "Germany", "value": 76285},
+    {"code": "no", "name": "Norway", "value": 73462}
+  ]
+}
