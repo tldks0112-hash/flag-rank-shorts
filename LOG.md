@@ -13,10 +13,10 @@
 | 009 | Smallest countries | UN Statistics Division | 2026-11-30 23:00 | YT – / TT 0 ⚠️ | 11월 한도 채우기 |
 | 010 | Most millionaires by country | UBS Global Wealth Report 2025 (end-2024) | 2026-11-29 09:00 | YT – / TT 210 | why: vidIQ 숏츠 아웃라이어 'Which country has the MOST millionaires?' 159x(216구독), 'Who has the most billionaires?' 99x/1.3M, 'Richest countries GDP per capita' 36x → 부(富) 계열 수요 확인. 미국·중국·영국·한국 등 대형 국가 포함 |
 | 011 | Population in 2050 (projection) | UN WPP 2024 | 2026-12-02 10:00 | YT – / TT 288 | 12/1 자동 제작 실패(사용량 한도) 대체분. 근거: 인구 계열이 TikTok 9K로 최고 성과, Next week focus 1순위 |
-| 012 | Most billionaires by country (top 9) | Forbes World's Billionaires List 2026 | 2026-12-05 09:00 | YT – / TT 283 (1일) | why: vidIQ 크레딧 소진(이번 회차 신규 조회 불가) → 기존 근거 사용: 'Who has the most billionaires?' 99x/1.3M 숏츠 아웃라이어(010 기록), Next week focus 2순위, 미·중·인도 라이벌. 후보 점수: 억만장자 23 > GDP per capita 21 > 올림픽 메달 16. 10위 대만은 분쟁 지역 규칙으로 제외해 Top 9 |
-| 013 | Richest countries per person (GDP per capita) | IMF WEO Apr 2026 (2025) | 2026-12-08 09:00 | | 12/5 시안님 요청으로 미리 제작. why: Next week focus 3순위 · 012 후보 점수 2위(21) · 1위 리히텐슈타인 반전. vidIQ 크레딧 0(12/27 리셋) → 기존 근거 사용. 마카오(비주권) 제외 |
-| 014 | Most UNESCO World Heritage Sites | UNESCO WH List (48th session, Jul 2026; Viszlyn·AtlasWise·StatRanker·Streamline 교차확인) | 2026-12-11 09:00 | | why: vidIQ 크레딧 0(12/27 리셋) → LOG 근거 사용. Next week focus 2순위(여행 006 245 후속). 후보 점수: UNESCO 22 > 빅맥지수 17 > 올림픽 통산메달 15(소련 등 소멸국 문제). 1위 이탈리아 62 vs 중국 61 단 1개 차 라이벌 + 인도·멕시코·영국 포함 |
-¹ YT 숫자는 11/29 부분값. 12/6 YT 영상별 조회수는 vidIQ 크레딧 0(12/27 리셋)·Metricool 영상별 값 null로 집계 불가(–). TT는 Metricool 12/6 누적.
+| 012 | Most billionaires by country (top 9) | Forbes World's Billionaires List 2026 | 2026-12-05 09:00 | YT – / TT 303 | why: vidIQ 크레딧 소진(이번 회차 신규 조회 불가) → 기존 근거 사용: 'Who has the most billionaires?' 99x/1.3M 숏츠 아웃라이어(010 기록), Next week focus 2순위, 미·중·인도 라이벌. 후보 점수: 억만장자 23 > GDP per capita 21 > 올림픽 메달 16. 10위 대만은 분쟁 지역 규칙으로 제외해 Top 9 |
+| 013 | Richest countries per person (GDP per capita) | IMF WEO Apr 2026 (2025) | 2026-12-08 09:00 | YT – / TT 621 (5일) | 12/5 시안님 요청으로 미리 제작. why: Next week focus 3순위 · 012 후보 점수 2위(21) · 1위 리히텐슈타인 반전. vidIQ 크레딧 0(12/27 리셋) → 기존 근거 사용. 마카오(비주권) 제외 |
+| 014 | Most UNESCO World Heritage Sites | UNESCO WH List (48th session, Jul 2026; Viszlyn·AtlasWise·StatRanker·Streamline 교차확인) | 2026-12-11 09:00 | YT – / TT – (미집계) | why: vidIQ 크레딧 0(12/27 리셋) → LOG 근거 사용. Next week focus 2순위(여행 006 245 후속). 후보 점수: UNESCO 22 > 빅맥지수 17 > 올림픽 통산메달 15(소련 등 소멸국 문제). 1위 이탈리아 62 vs 중국 61 단 1개 차 라이벌 + 인도·멕시코·영국 포함 |
+¹ YT 숫자는 11/29 부분값. 12/6 YT 영상별 조회수는 vidIQ 크레딧 0(12/27 리셋)·Metricool 영상별 값 null로 집계 불가(–). TT는 Metricool 12/6 누적. 012~014는 12/13 Metricool 누적(YT 영상별은 여전히 집계 불가, 014 TT는 Metricool 미반영).
 
 ## Posting rules (알고리즘용)
 - 게시 시간(KST): 09:00~09:30(미국 저녁), 03:00(유럽 저녁·미국 오후), 20:00~23:00(아시아 저녁·유럽 낮)
@@ -41,21 +41,30 @@
 - 로그 외 업로드(TT·YT): 'Which country has the most millionaires?' 343, 'Top 10 Most Populated' 125/90, 12/1 30초 영상 5개(Deadliest animals 245, Highest mountains 170, Tallest buildings 155, Planets 154/138). 렌더러 v1/v2 비교는 YT 영상별 데이터가 없어 보류.
 - 부진 주 카운트: 0 (YT 조회·구독 크게 상승, TT는 둔화) 
 
+## Weekly review 2026-12-13 (3주차)
+- 출처: vidIQ(YT 채널 합계, 무료 호출; 유료 크레딧 0 → 12/27 리셋), Metricool(YT 일별 12/7~9만 반영, TT 영상별 누적·팔로워). YT 영상별 조회·구독 기여는 이번 주도 집계 불가.
+- YouTube: 누적 16,190회(12/6 15,016 → 이번 주 +1,174) · 구독 13(변화 0). 지난주 +11.4K 대비 크게 둔화 — 11/30 급등 이후 새 영상(011~014) 노출이 약함.
+- TikTok: 로그 영상 포함 전체 누적 약 13.3K(12/6 약 12.7K → 이번 주 약 +0.6K, 014 제외) · 팔로워 3(+2, 첫 증가).
+- 잘 된 계열: 부(富)·경제 — 013 1인당 GDP TT 621(5일, 002 이후 최고, '#1 isn't who you think' 반전 훅), 백만장자 344, 억만장자 303. 3주 연속 부(富) 계열이 200~600대로 가장 안정적.
+- 약한 계열: 소국가(009) 여전히 0 ⚠️(앱에서 상태 확인 필요), 고층빌딩 119, GDP 총액(003) 155. 014 UNESCO는 TT 데이터 미반영이라 다음 주 판단.
+- 부진 주 카운트: 1 (YT 조회 둔화·구독 0, TT +0.6K). 2주 더 이어지면 테마 변경 제안.
+- 공백: 12/12~13 업로드 없음. Metricool 12월 8/20 사용 → 남은 12회로 12/31까지 2~3일에 1편(양 플랫폼 1쌍=2회) 가능.
+
 ## Monetization progress
 | 날짜 | YT 구독 (목표 1,000) | YT 쇼츠 90일 조회 (목표 10M) | TT 팔로워 (목표 10,000) | TT 30일 조회 (목표 100K) |
 |------|------|------|------|------|
 | 2026-11-29 | 5 (0.5%) | 3,611 (0.04%) | 1 (0.01%) | ~9.6K (9.6%) |
 | 2026-12-06 | 13 (1.3%) | 15,016 (0.15%) | 1 (0.01%) | ~12.7K (12.7%) |
+| 2026-12-13 | 13 (1.3%) | 16,190 (0.16%) | 3 (0.03%) | ~13.3K (13.3%) |
 - YT 1,000 근접 시 → 롱폼 "Top 50" 컴필레이션(8~10분) 제안 예정. TT 8,000 근접 시 → 65초+ Top 20 버전 제안 예정. 현재 둘 다 해당 없음.
-- Metricool 무료 한도: 12월 8/20 사용(게시 6 + 12/11 예약 2). 남은 12.
+- Metricool 무료 한도: 12월 8/20 사용(12/13 기준 8개 모두 게시 완료, 추가 예약 없음). 남은 12.
 
 ## Next week focus
-구독 기여는 영상별로 못 봤으므로 조회·YT 급등 주(인구·부·스포츠 업로드 주) 기준. 큰 나라 + 미국·유럽 시청자 관심(경제/스포츠/여행) 위주, 1위가 덜 알려진 지표는 피하기.
-1. Most Olympic medals of all time (Summer) — IOC/Olympedia (스포츠, 미국 1위·유럽 다수; 005 금메달 265 후속)
-2. Most UNESCO World Heritage Sites — UNESCO (여행, 이탈리아·중국·독일·프랑스·스페인; 006 방문국 245 후속)
-3. Highest average annual wages — OECD (경제, 미국·스위스·룩셈부르크 고단가)
-4. Shrinking populations: biggest population drop by 2050 — UN WPP 2024 (인구 계열 최강, 일본·한국·이탈리아·폴란드 등 유럽)
-5. Most expensive Big Mac (Big Mac Index) — The Economist (경제+재미, 스위스·미국·노르웨이)
-6. Most Ballon d'Or winners by country — France Football (스포츠, 유럽 축구 팬)
-7. Highest life expectancy — UN WPP 2024 (인구 계열, 일본·스위스·한국)
-- 소국가(009)·해안선(004)·고층빌딩(007)처럼 큰 나라가 안 나오는 지표는 줄이기.
+3주 데이터상 부(富)·경제 계열이 TT에서 가장 안정적(013 621 > 백만장자 344 > 억만장자 303). 구독 기여는 영상별로 못 봤으므로 TT 조회+팔로워 증가 주(013 게시 주) 기준. 미국·유럽 고단가 시청자용 경제/스포츠/여행 + 큰 나라 등장 + "1위 반전" 훅 유지.
+1. Highest average annual wages — OECD (경제, 미국·스위스·룩셈부르크·아이슬란드; 013 반전형 후속)
+2. Most expensive Big Mac (Big Mac Index) — The Economist (경제+재미, 스위스·미국·노르웨이)
+3. World's wealthiest cities (most millionaires) — Henley & Partners World's Wealthiest Cities Report (부 계열 최강, 뉴욕·베이 에어리어·도쿄·런던·파리; 도시라 국기+도시명)
+4. Most Olympic medals of all time (Summer) — Olympedia/IOC (스포츠, 미국 1위·유럽 다수; 소멸국은 별도 처리)
+5. Biggest population drop by 2050 — UN WPP 2024 (인구 계열 최강, 중국·일본·한국·이탈리아·폴란드)
+6. Highest life expectancy — UN WPP 2024 (인구, 일본·스위스·한국·스페인)
+- 소국가(009)·해안선(004)·고층빌딩(007)처럼 큰 나라가 안 나오는 지표는 계속 피하기.
