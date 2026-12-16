@@ -17,6 +17,7 @@
 | 013 | Richest countries per person (GDP per capita) | IMF WEO Apr 2026 (2025) | 2026-12-08 09:00 | YT – / TT 621 (5일) | 12/5 시안님 요청으로 미리 제작. why: Next week focus 3순위 · 012 후보 점수 2위(21) · 1위 리히텐슈타인 반전. vidIQ 크레딧 0(12/27 리셋) → 기존 근거 사용. 마카오(비주권) 제외 |
 | 014 | Most UNESCO World Heritage Sites | UNESCO WH List (48th session, Jul 2026; Viszlyn·AtlasWise·StatRanker·Streamline 교차확인) | 2026-12-11 09:00 | YT – / TT – (미집계) | why: vidIQ 크레딧 0(12/27 리셋) → LOG 근거 사용. Next week focus 2순위(여행 006 245 후속). 후보 점수: UNESCO 22 > 빅맥지수 17 > 올림픽 통산메달 15(소련 등 소멸국 문제). 1위 이탈리아 62 vs 중국 61 단 1개 차 라이벌 + 인도·멕시코·영국 포함 |
 | 015 | Highest average wages (Top 10) | OECD Average annual wages 2025, USD PPP 2025 prices (Wikipedia·RemoteLaws·bizstats·reykjavik.tours 교차확인) | 2026-12-14 09:00 | – | why: vidIQ 크레딧 0(12/27 리셋) → LOG 근거 사용. Next week focus 1순위, 부(富) 계열 3주 연속 최고(013 621). 후보 점수: 평균임금 20 > 빅맥지수 17(최신값 검증 어려움) > 2050 인구감소 19(011과 겹침·우크라이나 전쟁 연관). 1위 아이슬란드 vs 미국 4위 반전 훅. 제목 3안: 'Highest Paying Countries in the World 💰 #1 Isn't the USA!'(채택) / 'Which Country Pays the MOST? 💰' / 'Top 10 Highest Salaries by Country — #1 Will Surprise You 💵' |
+| 016 | World's wealthiest cities (most millionaires, Top 10) | Henley & Partners World's Wealthiest Cities Report 2025 (henleyglobal 보도자료 원문 + CEOWORLD·Whereig·WealthyGarage 교차확인) | 2026-12-17 09:00 | – | why: vidIQ 크레딧 0(12/27 리셋) → LOG 근거 사용. Next week focus 3순위(1순위는 015 완료), 부(富) 계열 3주 연속 최고(013 621). 후보 점수: 부자 도시 21 > 빅맥지수 18(최신값 검증 어려움) > 기대수명 16(미국 미등장). 뉴욕 vs 베이 에어리어 라이벌 + 미국 도시 4개·도쿄·런던·파리. 8위 홍콩(비주권) 제외 → 11위 밀라노 포함. 2026년판 미발간 확인(2025판이 최신). 제목 3안: 'Which City Has the MOST Millionaires? 💰 (4 Are American!)'(채택) / 'World's Richest Cities Ranked 💰 #1 Has 384,500 Millionaires' / 'Top 10 Wealthiest Cities in the World 🏙️ Guess #1!' |
 ¹ YT 숫자는 11/29 부분값. 12/6 YT 영상별 조회수는 vidIQ 크레딧 0(12/27 리셋)·Metricool 영상별 값 null로 집계 불가(–). TT는 Metricool 12/6 누적. 012~014는 12/13 Metricool 누적(YT 영상별은 여전히 집계 불가, 014 TT는 Metricool 미반영).
 
 ## Posting rules (알고리즘용)
@@ -58,7 +59,7 @@
 | 2026-12-06 | 13 (1.3%) | 15,016 (0.15%) | 1 (0.01%) | ~12.7K (12.7%) |
 | 2026-12-13 | 13 (1.3%) | 16,190 (0.16%) | 3 (0.03%) | ~13.3K (13.3%) |
 - YT 1,000 근접 시 → 롱폼 "Top 50" 컴필레이션(8~10분) 제안 예정. TT 8,000 근접 시 → 65초+ Top 20 버전 제안 예정. 현재 둘 다 해당 없음.
-- Metricool 무료 한도: 12월 8/20 사용(12/13 기준 8개 모두 게시 완료) + 015 예약 2개 = 10/20. 남은 10.
+- Metricool 무료 한도: 12월 8/20 사용(12/13 기준 8개 모두 게시 완료) + 015 예약 2개 + 016 예약 2개 = 12/20. 남은 8.
 
 ## Next week focus
 3주 데이터상 부(富)·경제 계열이 TT에서 가장 안정적(013 621 > 백만장자 344 > 억만장자 303). 구독 기여는 영상별로 못 봤으므로 TT 조회+팔로워 증가 주(013 게시 주) 기준. 미국·유럽 고단가 시청자용 경제/스포츠/여행 + 큰 나라 등장 + "1위 반전" 훅 유지.
