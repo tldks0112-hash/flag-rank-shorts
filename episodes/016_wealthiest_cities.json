@@ -1,0 +1,64 @@
+{
+  "title_line1": "WEALTHIEST",
+  "title_line2": "CITIES",
+  "question": "Which city has the most millionaires?",
+  "hook": "4 US cities... but which is #1?",
+  "unit": "",
+  "value_format": "plain",
+  "source": "Source: Henley & Partners Wealthiest Cities 2025 (excl. Hong Kong)",
+  "outro": "Which city would YOU move to?",
+  "items": [
+    {
+      "code": "us",
+      "name": "New York",
+      "value": 384500,
+      "note": "Richest city on Earth!"
+    },
+    {
+      "code": "us",
+      "name": "Bay Area",
+      "value": 342400,
+      "note": "Silicon Valley money!"
+    },
+    {
+      "code": "jp",
+      "name": "Tokyo",
+      "value": 292300
+    },
+    {
+      "code": "sg",
+      "name": "Singapore",
+      "value": 242400
+    },
+    {
+      "code": "us",
+      "name": "Los Angeles",
+      "value": 220600
+    },
+    {
+      "code": "gb",
+      "name": "London",
+      "value": 215700
+    },
+    {
+      "code": "fr",
+      "name": "Paris",
+      "value": 160100
+    },
+    {
+      "code": "au",
+      "name": "Sydney",
+      "value": 152900
+    },
+    {
+      "code": "us",
+      "name": "Chicago",
+      "value": 127100
+    },
+    {
+      "code": "it",
+      "name": "Milan",
+      "value": 115000
+    }
+  ]
+}
