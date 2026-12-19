@@ -1,0 +1,22 @@
+{
+  "title_line1": "MOST EXPENSIVE",
+  "title_line2": "BIG MAC",
+  "question": "Where is a Big Mac the most expensive?",
+  "hook": "The USA isn't even top 10...",
+  "unit": "",
+  "value_format": "usd2",
+  "source": "Source: The Economist Big Mac Index, July 2026 (USD)",
+  "outro": "How much is a Big Mac in YOUR country?",
+  "items": [
+    {"code": "ch", "name": "Switzerland", "value": 9.04},
+    {"code": "uy", "name": "Uruguay", "value": 8.94, "note": "Pricier than Norway!"},
+    {"code": "no", "name": "Norway", "value": 8.05},
+    {"code": "co", "name": "Colombia", "value": 8.00},
+    {"code": "il", "name": "Israel", "value": 7.67},
+    {"code": "gb", "name": "UK", "value": 7.40},
+    {"code": "se", "name": "Sweden", "value": 7.16},
+    {"code": "dk", "name": "Denmark", "value": 7.04},
+    {"code": "cr", "name": "Costa Rica", "value": 7.00},
+    {"code": "tr", "name": "Turkey", "value": 6.91, "note": "USA ($6.22) missed it!"}
+  ]
+}
