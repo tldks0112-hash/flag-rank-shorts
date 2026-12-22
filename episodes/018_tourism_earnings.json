@@ -1,0 +1,22 @@
+{
+  "title_line1": "BIGGEST TOURISM",
+  "title_line2": "EARNERS",
+  "question": "Which country earns the most from tourists?",
+  "hook": "France gets the most visitors... but not the most money",
+  "unit": "",
+  "value_format": "usd_billions",
+  "source": "Source: UN Tourism, intl. tourism receipts 2024 (USD)",
+  "outro": "Where would YOU spend the most?",
+  "items": [
+    {"code": "us", "name": "USA", "value": 215.0},
+    {"code": "es", "name": "Spain", "value": 106.5},
+    {"code": "gb", "name": "UK", "value": 84.5},
+    {"code": "fr", "name": "France", "value": 77.1, "note": "Most visited, only #4!"},
+    {"code": "it", "name": "Italy", "value": 58.7},
+    {"code": "ae", "name": "UAE", "value": 57.0, "note": "Beats Japan!"},
+    {"code": "tr", "name": "Turkey", "value": 56.3},
+    {"code": "jp", "name": "Japan", "value": 54.7},
+    {"code": "au", "name": "Australia", "value": 52.0},
+    {"code": "ca", "name": "Canada", "value": 51.4}
+  ]
+}
