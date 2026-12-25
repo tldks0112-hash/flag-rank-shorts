@@ -1,0 +1,22 @@
+{
+  "title_line1": "RICHEST CITIZENS",
+  "title_line2": "(MEDIAN WEALTH)",
+  "question": "Where is the TYPICAL person richest?",
+  "hook": "The USA isn't even in the top 25",
+  "unit": "",
+  "value_format": "usd",
+  "source": "Source: UBS Global Wealth Report 2026, median wealth per adult (end-2025)",
+  "outro": "Where does YOUR country rank?",
+  "items": [
+    {"code": "lu", "name": "Luxembourg", "value": 394005},
+    {"code": "be", "name": "Belgium", "value": 277166, "note": "Beats Switzerland!"},
+    {"code": "au", "name": "Australia", "value": 210783},
+    {"code": "nz", "name": "New Zealand", "value": 206617},
+    {"code": "dk", "name": "Denmark", "value": 203771},
+    {"code": "ca", "name": "Canada", "value": 147811},
+    {"code": "ch", "name": "Switzerland", "value": 145555, "note": "#1 in average wealth"},
+    {"code": "no", "name": "Norway", "value": 140003},
+    {"code": "jp", "name": "Japan", "value": 135745},
+    {"code": "it", "name": "Italy", "value": 131001}
+  ]
+}
