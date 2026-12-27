@@ -17,9 +17,18 @@
    - 공신력 있는 출처(CIA World Factbook, World Bank, UN, IMF, 공식 기관)로 **웹에서 수치 확인 후** 작성
    - 정치·분쟁·종교 등 논란 주제 제외, 국경 분쟁 지역 제외
    - 10개 항목, 국가 코드는 ISO 3166-1 alpha-2 소문자 (flag-icons 파일명)
-4. `episodes/NNN_slug.json` 작성 — **v2 필드 필수**: `question`(상단 고정 훅 질문, 예: "Which country has the most millionaires?"), 반전 포인트가 있는 1~2개 항목에 `note`(짧은 반전 문구, 예: "Beats China!", 25자 이내) → `python3 render.py episodes/X.json videos/X.mp4` → 프레임 확인
+4. **2026-12-28부터 기본 포맷은 v3 'A vs B 퀴즈'(아래 섹션)** — `render_vs.py` 사용. (예전 v2 카운트다운: `episodes/NNN_slug.json` 작성 — v2 필드 필수: `question`(상단 고정 훅 질문, 예: "Which country has the most millionaires?"), 반전 포인트가 있는 1~2개 항목에 `note`(짧은 반전 문구, 예: "Beats China!", 25자 이내) → `python3 render.py episodes/X.json videos/X.mp4` → 프레임 확인)
 5. git push 후 raw URL로 Metricool 예약 (YouTube short, madeForKids=false, isAiGeneratedContent=false, category=EDUCATION)
 6. LOG.md에 번호·주제·출처·예약 시각 기록
+
+## 영상 포맷 v3: A vs B 퀴즈 (2026-12-27, 시안님 승인)
+배경: 3주 연속 부진(YT 12/11 이후 새 쇼츠 3~24회, 구독·TT 팔로워 3주째 0) → 같은 카운트다운 템플릿 반복 탈피 + 참여·팔로우 유도.
+- `python3 render_vs.py episodes/NNN_vs_slug.json videos/NNN_vs_slug.mp4` (약 29초, 예시: `episodes/020_vs_wages_part1.json`)
+- 라운드마다 국기 2개 → 3-2-1 카운트다운 동안 시청자가 고름 → 정답 공개(초록 체크·수치), 5라운드, 마지막은 FINAL ROUND(가장 의외인 대결)
+- JSON: `format:"vs"`, `series`(예: "WHO EARNS MORE?"), `part`, `question`, `winner`("higher"/"lower"), `value_format`, `source`, `rounds:[{a,b,note?}]`. 모든 수치는 같은 출처·같은 연도 데이터 하나에서 가져올 것(웹에서 확인)
+- 라운드 구성: 1라운드 쉬운 워밍업(미국 등장 권장) → 2~4 박빙·반전(note로 'Only $1,919 apart' 등) → FINAL 반전. 승자 위치(위/아래) 섞기
+- 시리즈: 같은 series로 Part 1, 2, 3… 이어서 제작(아웃트로 'FOLLOW FOR PART N+1'이 거짓말이 되지 않게 다음 편을 실제로 만들 것)
+- 제목: "Can You Guess Which Country ___? 🤔 (Part 1)" / "Which Pays More? 5 Rounds — Most People Fail 🌍". 캡션·첫 댓글: "Comment your score /5 👇 Follow for Part 2"
 
 ## 영상 포맷 v2 (2026-11-29, 경쟁 채널 분석 반영)
 경쟁/아웃라이어 쇼츠(vidIQ: 국기·지도 랭킹, TikTok 지도 카운트다운) 공통 강점을 렌더러에 적용:

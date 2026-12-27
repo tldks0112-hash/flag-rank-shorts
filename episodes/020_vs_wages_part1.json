@@ -1,0 +1,18 @@
+{
+  "format": "vs",
+  "series": "WHO EARNS MORE?",
+  "part": 1,
+  "question": "Which country pays HIGHER average wages?",
+  "winner": "higher",
+  "value_format": "usd",
+  "unit": "",
+  "source": "Source: OECD average annual wages, 2025 (USD PPP, 2025 prices)",
+  "outro": "How many did you get right?",
+  "rounds": [
+    {"a": {"code": "us", "name": "USA", "value": 86977}, "b": {"code": "de", "name": "Germany", "value": 76285}},
+    {"a": {"code": "no", "name": "Norway", "value": 73462}, "b": {"code": "nl", "name": "Netherlands", "value": 80136}, "note": "Norway is lower!"},
+    {"a": {"code": "be", "name": "Belgium", "value": 80009}, "b": {"code": "dk", "name": "Denmark", "value": 78090}, "note": "Only $1,919 apart"},
+    {"a": {"code": "ch", "name": "Switzerland", "value": 92285}, "b": {"code": "lu", "name": "Luxembourg", "value": 98530}},
+    {"a": {"code": "is", "name": "Iceland", "value": 100605}, "b": {"code": "us", "name": "USA", "value": 86977}, "note": "#1 in the OECD!"}
+  ]
+}

@@ -21,6 +21,7 @@
 | 017 | Most expensive Big Mac (Top 10, USD) | The Economist Big Mac Index, July 2026 (Economist 공식 GitHub 데이터 big-mac-raw-index.csv + JNS 2026-08 기사로 스위스 1위·이스라엘 $7.67·미국 $6.22 교차확인) | 2026-12-20 09:00 | YT 3 / TT 477 (7일) | why: vidIQ 크레딧 0(12/27 리셋) → LOG 근거 사용. Next week focus 2순위(1·3순위 015·016 완료), 부(富)·경제 계열 3주 연속 최고(013 621). 후보 점수: 빅맥지수 20(이전 '검증 어려움'은 Economist 원자료 CSV로 해결) > 2050 인구감소 19(전쟁 연관 국가) > 기대수명 16(미국 미등장). 훅 'USA isn't even top 10'(미국 $6.22, 12위) + 우루과이 2위 반전. 유로존(비국가) 제외. 렌더러에 value_format 'usd2'(소수 둘째 자리) 추가. 제목 3안: 'Where Is a Big Mac the MOST Expensive? 🍔 (USA Isn't Top 10!)'(채택) / 'Most Expensive Big Mac by Country 🍔 Guess #1!' / 'Big Mac Index 2026 Ranked 🍔 #1 Costs Over $9' |
 | 018 | Biggest tourism earners (intl. tourism receipts, Top 10) | UN Tourism World Tourism Barometer, 2024 receipts USD (Wikipedia 'World Tourism rankings' + Mappr 교차확인; ZeroHedge/Visual Capitalist 순위 동일) | 2026-12-23 09:00 | YT 3 / TT 557 (4일) | why: vidIQ 크레딧 10(<30, 12/27 리셋) → LOG 근거 사용. Next week focus 1순위, 여행(014 658)+경제(013 627) 계열 결합. 후보 점수: 관광수입 21 > 성인 중위자산 19(UBS 수치 검증 부담) > 올림픽 통산메달 16(소련·동독 처리). 훅 '프랑스는 방문객 1위인데 수입은 4위' + 스페인 2위·UAE가 일본 앞. 렌더러에 value_format 'usd_billions' 추가. 제목 3안: 'Which Country Earns the MOST From Tourists? 💰 (Not France!)'(채택) / 'Top 10 Tourism Money Makers 🌍 Guess #1!' / 'Countries That Earn the Most From Tourism ✈️ #1 Made $215B'. Metricool 12월 16/20 |
 | 019 | Richest citizens by median wealth per adult (Top 10, USD) | UBS Global Wealth Report 2026, end-2025 (UBS 보도자료 Table 1 원문 + Time Out AU 수치 일치·Euronews 순위 일치) | 2026-12-26 09:00 | YT 4 (1.5일) / TT – (미반영) | why: vidIQ 크레딧 10(<30, 12/27 리셋) → LOG 근거 사용. Next week focus 3순위(1순위 018 완료), 부(富) 계열 4주 연속 TT 상위(013 627·015 577), 013형 반전 훅. 후보 점수: 중위자산 21(2026판 신규 발간) > 최다 방문 도시 21(2위 홍콩 비주권 제외 문제로 탈락) > 올림픽 통산메달 16·노벨상 16(미국 1위 뻔함). 훅 'USA isn't even top 25'(미국 $68,998, UBS 표 28위) + 벨기에가 스위스 앞(스위스는 평균 1위). 6위 홍콩(비주권) 제외 → 11위 이탈리아 포함. 제목 3안: 'Where Is the Typical Person RICHEST? 💰 (USA Isn't Top 25!)'(채택) / 'Richest Citizens by Country 💰 Guess #1!' / 'Median Wealth by Country 2026 💵 #1 Will Surprise You'. Metricool 12월 18/20 |
+| 020 | [v3 VS 퀴즈] Who earns more? Part 1 (5라운드) | OECD Average annual wages 2025 (015와 동일 검증 데이터) | 미예약 (시안님 확인 대기) | – | 포맷 변경 시안님 승인(12/27) 후 첫 v3 샘플. 렌더러 render_vs.py |
 ¹ YT 숫자는 11/29 부분값. 12/6 YT 영상별 조회수는 vidIQ 크레딧 0(12/27 리셋)·Metricool 영상별 값 null로 집계 불가(–). TT는 Metricool 12/6 누적. 012~014는 12/13 Metricool 누적(YT 영상별은 여전히 집계 불가, 014 TT는 Metricool 미반영). 014~017은 12/20 Metricool 누적(016·017 TT 미반영, YT 영상별 여전히 불가 — vidIQ 크레딧 0, Metricool YT 영상별 0행).
 ³ 12/27 누적값(vidIQ YT 영상별 첫 집계 성공 + Metricool TT). 게시 7일이 넘은 영상은 7일값이 아니라 누적.
 
@@ -70,7 +71,7 @@
 - TikTok: 전체 누적 16,301(12/20 14,654 → +1,647, 016·017 신규 반영 포함) · 팔로워 4(변화 0). 새 영상은 꾸준히 480~670회지만 팔로우 전환 0.
 - 잘 된 계열: TT 여행+경제 018 관광수입 557(4일, 이번 주 신규 최고), 부(富) 016 부자 도시 574. 누적 기준 TT 상위는 여전히 014 UNESCO 672·013 1인당 GDP 633·015 평균임금 581.
 - 약한 계열: 017 빅맥지수 TT 477(7일, 이번 주 최저)·YT 3. YT는 주제와 무관하게 전부 부진.
-- 부진 주 카운트: 3 (YT +62·구독 0, TT 팔로워 0) → 규칙상 시안님께 테마/포맷 변경 제안(자동 변경 안 함). 제안: ① 같은 데이터·렌더러로 '국가 맞히기 퀴즈'(힌트→3초 카운트→정답) 또는 'A vs B' 대결 포맷으로 전환해 YT 반복 콘텐츠 인식 탈피 ② TT 팔로우 전환용 'Part 1/2' 시리즈 + 캡션 'Follow for Part 2'. 승인 전까지 기존 포맷 유지.
+- 부진 주 카운트: 3 (YT +62·구독 0, TT 팔로워 0) → 규칙상 시안님께 테마/포맷 변경 제안(자동 변경 안 함). 제안: ① 같은 데이터·렌더러로 '국가 맞히기 퀴즈'(힌트→3초 카운트→정답) 또는 'A vs B' 대결 포맷으로 전환해 YT 반복 콘텐츠 인식 탈피 ② TT 팔로우 전환용 'Part 1/2' 시리즈 + 캡션 'Follow for Part 2'. → 12/27 시안님 승인 "포맷 변경해봐": v3 A vs B 퀴즈(render_vs.py) + Part 시리즈 도입, 020 샘플 제작.
 
 ## Monetization progress
 | 날짜 | YT 구독 (목표 1,000) | YT 쇼츠 90일 조회 (목표 10M) | TT 팔로워 (목표 10,000) | TT 30일 조회 (목표 100K) |
@@ -85,7 +86,7 @@
 - Metricool 무료 한도: 12월 18/20 사용(011~019 × YT+TT, 예약 대기 0, 12/27 확인). 남은 2 = 1편(12/28 제작분). 1/1 리셋.
 
 ## Next week focus
-5주 데이터: TT는 여행+경제(018 557, 014 672)와 부(富)(013 633, 015 581, 016 574)가 안정적, 빅맥(017 477)은 약간 낮음. YT는 12/11 이후 주제 무관 부진 → 마지막 YT 성공작은 013 1인당 GDP(1,064). 구독은 영상별 데이터 없음. ⚠️ 3주 연속 부진으로 포맷 변경을 시안님께 제안 중 — 승인되면 아래 주제를 새 포맷으로 제작. 12월 남은 Metricool 2 = 1편(12/28), 1월은 20(=10편).
+5주 데이터: TT는 여행+경제(018 557, 014 672)와 부(富)(013 633, 015 581, 016 574)가 안정적, 빅맥(017 477)은 약간 낮음. YT는 12/11 이후 주제 무관 부진 → 마지막 YT 성공작은 013 1인당 GDP(1,064). 구독은 영상별 데이터 없음. ✅ 12/27 포맷 변경 승인 → 아래 주제는 v3 'A vs B 퀴즈'(render_vs.py, Part 시리즈)로 제작. 같은 출처 데이터에서 5개 대결 구성. 'WHO EARNS MORE? Part 2'(OECD 임금 나머지 국가: 오스트리아·독일·영국·프랑스·일본·한국 등)도 후보. 12월 남은 Metricool 2 = 1편(12/28), 1월은 20(=10편).
 1. Most Olympic medals of all time (Summer) — Olympedia/IOC (스포츠, 미국 압도·영국·프랑스·독일; 소련·동독 제외 표기)
 2. Most powerful passports 2026 — Henley Passport Index (여행, 유럽·싱가포르·일본·한국 vs 미국 하락 반전 훅)
 3. Most expensive cities to live — EIU/Mercer Cost of Living (경제+여행, 016 도시형 포맷 재사용; 취리히·싱가포르·뉴욕·제네바)
