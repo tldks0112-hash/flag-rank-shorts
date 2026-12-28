@@ -1,0 +1,18 @@
+{
+  "format": "vs",
+  "series": "WHO HAS MORE PEOPLE?",
+  "part": 1,
+  "question": "Which country has MORE people?",
+  "winner": "higher",
+  "value_format": "decimal1",
+  "unit": "M",
+  "source": "Source: UN World Population Prospects 2024 (2026 est.)",
+  "outro": "How many did you get right?",
+  "rounds": [
+    {"a": {"code": "us", "name": "USA", "value": 349.0}, "b": {"code": "id", "name": "Indonesia", "value": 287.9}},
+    {"a": {"code": "br", "name": "Brazil", "value": 213.6}, "b": {"code": "pk", "name": "Pakistan", "value": 259.3}, "note": "Pakistan wins!"},
+    {"a": {"code": "ph", "name": "Philippines", "value": 117.7}, "b": {"code": "jp", "name": "Japan", "value": 122.4}, "note": "Only 4.7M apart"},
+    {"a": {"code": "ng", "name": "Nigeria", "value": 242.4}, "b": {"code": "ru", "name": "Russia", "value": 143.4}, "note": "99M more than Russia!"},
+    {"a": {"code": "mx", "name": "Mexico", "value": 133.0}, "b": {"code": "et", "name": "Ethiopia", "value": 138.9}, "note": "Ethiopia beats Mexico!"}
+  ]
+}
