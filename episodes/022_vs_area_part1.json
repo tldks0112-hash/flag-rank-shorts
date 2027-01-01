@@ -1,0 +1,18 @@
+{
+  "format": "vs",
+  "series": "WHICH IS BIGGER?",
+  "part": 1,
+  "question": "Which country is BIGGER?",
+  "winner": "higher",
+  "value_format": "plain",
+  "unit": "km²",
+  "source": "Source: UN Statistics Division (total area) · FAO 2024",
+  "outro": "How many did you get right?",
+  "rounds": [
+    {"a": {"code": "us", "name": "USA", "value": 9525067}, "b": {"code": "br", "name": "Brazil", "value": 8510346}},
+    {"a": {"code": "mx", "name": "Mexico", "value": 1964375}, "b": {"code": "sa", "name": "Saudi Arabia", "value": 2149690}, "note": "Saudi Arabia wins!"},
+    {"a": {"code": "ng", "name": "Nigeria", "value": 923768}, "b": {"code": "no", "name": "Norway", "value": 386224}, "note": "2.4x bigger than Norway!"},
+    {"a": {"code": "de", "name": "Germany", "value": 357581}, "b": {"code": "jp", "name": "Japan", "value": 377915}, "note": "Japan is bigger!"},
+    {"a": {"code": "gb", "name": "UK", "value": 244376}, "b": {"code": "ec", "name": "Ecuador", "value": 283561}, "note": "Ecuador beats the UK!"}
+  ]
+}
